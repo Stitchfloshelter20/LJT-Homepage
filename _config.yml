@@ -32,6 +32,11 @@ collections:
     output: true
     permalink: /:collection/:path/
 
+include:
+  - .htaccess
+  - _pages
+  - files
+
 defaults:
   - scope:
       path: ""
