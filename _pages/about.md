@@ -7,12 +7,12 @@ redirect_from:
   - /about.html
 ---
 
-Junteng Liu is a Ph.D. candidate in Computer Science at the Hong Kong University of Science and Technology and a member of the HKUST NLP Group. His research focuses on natural language processing and machine learning.
+Junteng Liu is a first-year Ph.D. candidate at the HKUST NLP Group and is pursuing a Ph.D. in Computer Science at the Hong Kong University of Science and Technology (2024–Present). His research focuses on natural language processing and machine learning.
 
 ## Personal Details
 
 - **Name:** Junteng Liu
-- **Position:** Ph.D. candidate, HKUST NLP Group
+- **Position:** First-year Ph.D. candidate, HKUST NLP Group
 - **Email:** [jliugi@connect.ust.hk](mailto:jliugi@connect.ust.hk)
 - **GitHub:** [Vicent0205](https://github.com/Vicent0205)
 - **Google Scholar:** [Junteng Liu's profile](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate)
