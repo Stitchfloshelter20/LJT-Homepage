@@ -18,7 +18,7 @@ baseurl                  : "/LJT-Homepage"
 repository               : "Stitchfloshelter20/LJT-Homepage"
 
 # Site Author
- author:
+author:
   # Biographic information
   avatar           : "profile.png"
   name             : "Junteng Liu"
